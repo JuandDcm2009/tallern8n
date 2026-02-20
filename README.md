@@ -1,3 +1,6 @@
+#Taller Etico IA 
+By Juan Diego Cristancho Maldonado
+
 📚 Parte 1 – Activación conceptual (Reflexión inicial)
 Análisis sobre la responsabilidad moral en la IA
 La Inteligencia Artificial no puede ser considerada moralmente responsable de sus actos porque carece de conciencia, valores propios y autonomía real; funciona procesando datos mediante modelos matemáticos y reconociendo patrones, no mediante el discernimiento ético. La responsabilidad siempre recae en los seres humanos —diseñadores, desarrolladores y organizaciones— puesto que la IA es una herramienta que refleja los valores, datos y decisiones que estos actores deciden integrar en ella.
